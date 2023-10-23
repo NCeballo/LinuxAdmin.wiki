@@ -1,0 +1,1 @@
+[CIS245_ServerSetup.docx](https://github.com/NCeballo/LinuxAdmin/files/13065485/CIS245_ServerSetup.docx)
