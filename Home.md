@@ -53,8 +53,19 @@ Challenge - figuring out awk and its uses
 **Week ending 10/22**
 
 
-Accomplishment - Finished up the midterm assignment
+Accomplishment - Finished up the midterm presentation
 
 
 Challenge - Scrambling because I left work for last minute
+
+
+
+
+**Week ending 10/29**
+
+
+Accomplishment - Passing in my midterm assignment fully completed
+
+
+Challenge - Trying to give actual feedback to my classmates about their portfolio's
 
