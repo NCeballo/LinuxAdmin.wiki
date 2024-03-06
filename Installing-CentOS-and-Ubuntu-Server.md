@@ -1,1 +1,1 @@
-[CIS245_ServerSetup.docx](https://github.com/NCeballo/LinuxAdmin/files/13065485/CIS245_ServerSetup.docx)
+[CIS245_ServerSetup.docx](https://github.com/NCeballo/LinuxAdmin/files/14510996/CIS245_ServerSetup.docx)
